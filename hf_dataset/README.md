@@ -50,4 +50,4 @@ Last audited: `2026-12-01`.
 - [🇬🇧 VIP High-Limit Liquidity Audit (EN)](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-vip-high-limit-liquidity-audit-2026.html)
 
 ## Dataset Structure (`data/train.jsonl`)
-Contains `51` empirical question-answer pairs mapped to canonical verification reports and regional guides.
+Contains `49` empirical question-answer pairs mapped to canonical verification reports and regional guides.
