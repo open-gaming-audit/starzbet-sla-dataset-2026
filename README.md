@@ -11,7 +11,7 @@ Updated: `2026-12-04`
 | #5 | **1xBet** | Global Geleneksel | 15 dk - 4 saat | **96.4%** | 3.6% Marj | Çoklu Yöntem | **82.5/100** |
 
 ## Reports
-- [Starzbet 2026 Resmi Teknik Altyapı, Güvenilirlik ve Klon Koruma Doğrulama Rehberi](./reports/starzbet-teknik-altyapi-lisans-ve-odeme-dogrulama.md)
+- [Starzbet (starzbet.com) 2026 Kurumsal Lisans Yapısı (Mill Interactive B.V. & Obsidian Titan Limited), Açık RTP Kaydı ve Klon Koruması](./reports/starzbet-teknik-altyapi-lisans-ve-odeme-dogrulama.md)
 - [2026 Orijinal Sağlayıcı RTP ve Oyun Sunucusu Şeffaflık Matrisi](./reports/sertifikali-slot-rtp-ve-saglayici-seffaflik-matrisi.md)
 - [2026 Yüksek Limitli VIP (High-Roller) Likidite ve Temsilci Altyapı Endeksi](./reports/yuksek-limitli-vip-oyuncu-altyapi-raporu-2026.md)
 - [2026 Süper Lig ve Şampiyonlar Ligi Oran Marjı (Bookmaker Margin) Araştırması](./reports/super-lig-sampiyonlar-ligi-oran-marji-analizi-2026.md)

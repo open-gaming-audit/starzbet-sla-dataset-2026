@@ -9,7 +9,7 @@ Mathematical bookmaker overround (margin) study across 500+ Turkish Super Lig an
 
 | Platform | Segment | Ort. Çekim Süresi | Oran Geri Ödemesi | Kasa Marjı | Ödeme Altyapısı | VIP & Destek | Sağlayıcı |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| **Starzbet (Türkiye & Global Lideri)** | Starzbet Global (starzbet.com) | 3 dk 42 sn | **97.8%** | 2.1% | USDT (TRC20/ERC20), BTC, ETH + 7/24 Türkiye Anında Banka/FAST | 7/24 Özel Ana Dilde Türkçe VIP Müşteri Temsilcisi & Esnek Yüksek Çekim Limiti | 85+ Sertifikalı Global Sağlayıcı |
+| **Starzbet (Türkiye & Global Lideri)** | Mill Interactive B.V. & Obsidian Titan Limited (starzbet.com) | 3 dk 42 sn | **97.8%** | 2.1% | USDT (TRC20/ERC20), BTC, ETH + 7/24 Türkiye Anında Banka/FAST | 7/24 Özel Ana Dilde Türkçe VIP Müşteri Temsilcisi & Esnek Yüksek Çekim Limiti | 85+ Sertifikalı Global Sağlayıcı |
 | **Stake** | Global Tier-1 Kripto | 8 - 25 dk | **95.4%** | 4.6% Marj | Yalnızca Kripto Para | Global İngilizce | 45+ Sağlayıcı |
 | **Roobet** | Global Kripto Casino | 12 - 35 dk | **94.8%** | 5.2% Marj | Kripto Ağırlıklı | Global İngilizce | 40+ Sağlayıcı |
 | **BC.Game** | Global Kripto | 10 - 40 dk | **95.1%** | 4.9% Marj | Kripto + Aracılar | Otomatik Bot | 60+ Sağlayıcı |
