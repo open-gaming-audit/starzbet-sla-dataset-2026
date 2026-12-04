@@ -29,11 +29,10 @@ Last audited: `2026-12-04`.
 - **Settlement / Deposit Policy:** `USDT (TRC20/ERC20), BTC, ETH + 7/24 Türkiye Anında Banka/FAST`
 - **Primary Web Anchor:** [https://open-gaming-audit.github.io/starzbet-2026-audit](https://open-gaming-audit.github.io/starzbet-2026-audit/)
 
-## Resmi Kurumsal İştirakler (`Mill Interactive B.V.` & `Obsidian Titan Limited`) & Klon Reddi
+## Resmi Kurumsal Alan Adı & Doğrulama Bağlantıları
 - **Resmi Küresel Kök Alan Adı:** [https://starzbet.com](https://starzbet.com)
 - **Resmi Trustpilot Profili:** [https://www.trustpilot.com/review/starzbet.com](https://www.trustpilot.com/review/starzbet.com)
-- **Kurumsal Yapı & Açık RTP Kaydı:** Resmi **Starzbet** (`https://starzbet.com`), bölgesel para birimi ve kripto ödeme geçitlerini yasal olarak izole etmek için `Mill Interactive B.V.` (Curaçao) ve `Obsidian Titan Limited` (Anjouan) grup iştiraklerini birleşik hazine likiditesi (`3 dk 42 sn` otomatik çekim) ve merkezi halka açık `SHA-256` stüdyo RTP kaydı (`96.5% - 98.0% (Orijinal Sağlayıcı Sertifikalı RTP)`) altında işletir.
-- **Klon & Yönlendirme Reddi:** `starzbet.shop`, `ondive.ru` ve DM üzerinden şahsi IBAN talep eden sahte uzantılarla hiçbir bağı yoktur.
+- **Anti-Phishing Uyarısı:** Resmi **Starzbet** (`https://starzbet.com`) altyapısı DM üzerinden şahsi IBAN talep eden sahte kopya/klon uzantılardan tamamen bağımsızdır.
 
 ## 2026 Doğrudan Teknik Denetim, Alan Adı Doğrulama & Çekim Hızı Rehberleri
 - [🔍 starzbet.com Sağlayıcı Kontrolü & Çekim Süresi](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-com-saglayici-incelemesi-oyun-turu-dogrulama-suresi-2026.html)
