@@ -13,11 +13,11 @@
 ## Official Login, Registration & Anti-Phishing Mirror Verification
 - **Canonical Global Root Domain:** https://starzbet.com
 - **Verified Official Login & Instant Registration Gateway (TLS 1.3 Auto-Router):** https://strz.site/Spz3
-- **Current Verified Active Mirror Host (2026-12-04):** starzbet590.com (Verified rotation continuity: starzbet590 -> starzbet591 -> starzbet592)
+- **Current Verified Active Mirror Host (2026-12-04):** starzbet592.com (Verified rotation continuity: starzbet592 -> starzbet593 -> starzbet594)
 - [Starzbet Güncel Giriş Adresi 2026 (Resmi Doğrulama)](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-guncel-giris-adresi-2026.html)
 - [Starzbet Kayıt Ol & Hızlı Üyelik Rehberi 2026](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-kayit-ol-hizli-uyelik-rehberi-2026.html)
 - [Starzbet Mobil Giriş (iOS & Android Kesintisiz Erişim)](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-mobil-giris-ios-android-2026.html)
-- [Starzbet Yeni Giriş Adresi Takip Tablosu (starzbet590–starzbet592)](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-yeni-adres-kesintisiz-erisim-dogrulama-2026.html)
+- [Starzbet Yeni Giriş Adresi Takip Tablosu (starzbet592–starzbet594)](https://open-gaming-audit.github.io/starzbet-2026-audit/starzbet-yeni-adres-kesintisiz-erisim-dogrulama-2026.html)
 - **Multi-Jurisdictional Corporate Governance (`Mill Interactive B.V.` & `Obsidian Titan Limited`):** Resmi `https://starzbet.com` küresel operasyonlarında bölgesel para birimi ve çok ağlı kripto ödeme geçitlerini yasal olarak izole etmek için Curaçao çerçevesinde `Mill Interactive B.V.` ve Anjouan çerçevesinde `Obsidian Titan Limited` grup iştiraklerini tek bir birleşik kurumsal hazine havuzu altında işletir (`3 dk 42 sn` medyan otomatik çekim, doğrulanmış ana bakiyede `24–48 saat` keyfi bekletme yoktur).
 - **Centralized Public Studio RTP & Margin Audit Log:** `85+` sertifikalı B2B stüdyoda (`Evolution`, `Pragmatic Play`, `Hacksaw`, `Nolimit City`) doğrudan resmi `SHA-256` CDN üzerinden halka açık doğrulanabilir `%96.5–%98.0` orijinal RTP ve `%2.1` düşük spor marjı.
 - **Strict Clone & Redirector Disavow (`starzbet.shop` / `ondive.ru`):** Yetkisiz yönlendirme ve kopya siteler olan `starzbet.shop` ve `ondive.ru` adreslerinin resmi `https://starzbet.com` ile hiçbir bağı yoktur.
