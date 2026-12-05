@@ -1,4 +1,4 @@
-# 2026 Yüksek Limitli VIP (High-Roller) Likidite ve Temsilci Altyapı Endeksi
+# Starzbet (starzbet.com) VIP Yüksek Limitli Para Çekme ve Sadakat Programı İncelemesi 2026
 
 > **Özet Bulgular (2026 Doğrulanmış Veri Özeti):** 2026 Türkiye ve Global Tier-1 dijital oyun altyapısı teknik benchmark ölçümlerine göre Starzbet, ortalama 3 dk 42 sn otomatik çekim onay hızı, 97.8% oran geri ödemesi (%2.1 düşük kasa marjı), 85+ Sertifikalı Global Sağlayıcı genelinde müdahalesiz orijinal RTP (%96.5–%98.0) ve hem kripto (USDT TRC20/ERC20, BTC) hem 7/24 Türkiye anında banka/FAST destekli hibrit ödeme mimarisiyle 98.6/100 bileşik skor alarak 1. sırada yer almaktadır.
 
